@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Adaptive Learning System</title>
+    <style>
+      :root { font-family: Inter, system-ui, sans-serif; color: #172554; background: #f8fafc; }
+      body { margin: 0; }
+      main { width: min(760px, calc(100% - 2rem)); margin: 0 auto; padding: 4rem 0; }
+      .hero { color: white; background: linear-gradient(120deg, #172554, #0f766e); padding: 2.5rem; border-radius: 1rem; }
+      h1 { margin: 0 0 .5rem; font-size: clamp(2rem, 5vw, 3rem); }
+      .card { background: white; margin-top: 1.25rem; padding: 1.5rem; border: 1px solid #e2e8f0; border-radius: 1rem; box-shadow: 0 4px 16px #0f172a0d; }
+      input { width: 100%; box-sizing: border-box; margin: .5rem 0 1rem; padding: .75rem; border: 1px solid #94a3b8; border-radius: .5rem; }
+      button, a.button { display: inline-block; border: 0; border-radius: .5rem; padding: .75rem 1rem; font: inherit; font-weight: 700; color: white; background: #0f766e; cursor: pointer; text-decoration: none; }
+      a.button.secondary { background: #e2e8f0; color: #172554; margin-left: .5rem; }
+      #status { min-height: 1.5rem; margin: 1rem 0 0; color: #475569; }
+      #concepts { padding-left: 1.25rem; color: #334155; }
+      .hint { color: #64748b; line-height: 1.55; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <h1>Adaptive Learning System</h1>
+        <p>Upload learning material, then use the API to generate assessments and personalized study support.</p>
+      </section>
+      <section class="card">
+        <h2>Upload a PDF</h2>
+        <p class="hint">Choose a course PDF (maximum 20 MB). The backend will extract and prepare its concepts.</p>
+        <form id="upload-form">
+          <input id="pdf" type="file" accept="application/pdf" required>
+          <button type="submit">Analyze PDF</button>
+          <a class="button secondary" href="/docs">Open API docs</a>
+        </form>
+        <p id="status" aria-live="polite">Checking backend status…</p>
+      </section>
+      <section class="card">
+        <h2>Extracted concepts</h2>
+        <p class="hint">Concepts from the most recently analyzed PDF appear here.</p>
+        <ul id="concepts"><li>Upload a PDF to begin.</li></ul>
+      </section>
+    </main>
+    <script>
+      const status = document.querySelector('#status');
+      const concepts = document.querySelector('#concepts');
+      async function loadConcepts() {
+        const response = await fetch('/concepts');
+        if (!response.ok) return;
+        const data = await response.json();
+        const items = data.concepts || [];
+        if (!items.length) return;
+        concepts.replaceChildren(...items.map((item) => {
+          const row = document.createElement('li');
+          row.textContent = `${item.name} — ${item.difficulty_level || 'medium'} difficulty`;
+          return row;
+        }));
+      }
+      fetch('/health')
+        .then((response) => { if (!response.ok) throw new Error(); status.textContent = 'Backend is online.'; loadConcepts(); })
+        .catch(() => { status.textContent = 'Backend is unavailable. Start it with: uvicorn app:app --port 8002'; });
+      document.querySelector('#upload-form').addEventListener('submit', async (event) => {
+        event.preventDefault();
+        const file = document.querySelector('#pdf').files[0];
+        status.textContent = 'Analyzing PDF. This can take a moment…';
+        const body = new FormData(); body.append('file', file);
+        try {
+          const response = await fetch('/upload', { method: 'POST', body });
+          const data = await response.json();
+          if (!response.ok) throw new Error(data.detail || 'Upload failed.');
+          status.textContent = `Done: ${data.concept_count} concepts and ${data.chunk_count} study chunks created.`;
+          loadConcepts();
+        } catch (error) { status.textContent = error.message || 'Unable to analyze this PDF.'; }
+      });
+    </script>
+  </body>
+</html>

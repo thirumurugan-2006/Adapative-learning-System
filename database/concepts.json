@@ -1,0 +1,560 @@
+[
+    {
+        "name": "Machine Learning",
+        "description": "Machine learning is a branch of artificial intelligence and computer science that focuses on using data and algorithms to enable AI to imitate the way humans learn. It is a subarea of artificial intelligence that focuses on the use of data and algorithms to improve accuracy.",
+        "keywords": [
+            "Data",
+            "Artificial Intelligence",
+            "Algorithms",
+            "Computer Science"
+        ],
+        "difficulty_level": "easy",
+        "page_numbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+        ],
+        "related_concepts": [
+            "Reinforcement Learning",
+            "Unsupervised Learning",
+            "Key Concepts",
+            "Types Of Machine Learning",
+            "Supervised Learning"
+        ]
+    },
+    {
+        "name": "Supervised Learning",
+        "description": "Supervised learning is a type of machine learning where the AI is trained on labeled data to learn the relationship between the input and output. It involves determining the type of training dataset and using common algorithms to make predictions.",
+        "keywords": [
+            "Labeled Data",
+            "Algorithms",
+            "Dataset",
+            "Predictions",
+            "Training Dataset",
+            "labeled data"
+        ],
+        "difficulty_level": "medium",
+        "page_numbers": [
+            2,
+            3,
+            4,
+            15,
+            16,
+            17,
+            18,
+            26,
+            27,
+            28,
+            29,
+            30,
+            41,
+            42,
+            43,
+            44
+        ],
+        "related_concepts": [
+            "Reinforcement Learning",
+            "First Determine Type",
+            "Machine Learning",
+            "Unsupervised Learning",
+            "Key Concepts",
+            "Types Of Supervised Learning"
+        ]
+    },
+    {
+        "name": "Unsupervised Learning",
+        "description": "Unsupervised learning is a type of machine learning where the AI is trained on unlabeled data to discover patterns and relationships. It involves using algorithms such as K-Means Clustering and K-Nearest Neighbors to learn from the data.",
+        "keywords": [
+            "Hidden Patterns",
+            "Labeled Data",
+            "Algorithms",
+            "Unlabeled Data",
+            "Unsupervised",
+            "Patterns"
+        ],
+        "difficulty_level": "medium",
+        "page_numbers": [
+            2,
+            3,
+            4,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            39
+        ],
+        "related_concepts": [
+            "Knn K-Nearest Neighbors",
+            "Reinforcement Learning",
+            "Unsupervised Learning Algorithms",
+            "Types Of Unsupervised Learning",
+            "Steps In Supervised Learning",
+            "Machine Learning",
+            "K Means Clustering",
+            "Common Algorithms",
+            "Association Rule",
+            "K-Means Clustering",
+            "Supervised Learning"
+        ]
+    },
+    {
+        "name": "Reinforcement Learning",
+        "description": "Although not clearly defined in the text, Reinforcement Learning is typically a type of machine learning where an agent learns by interacting with an environment and receiving rewards or penalties. However, the text mistakenly describes it using the definition of Supervised Learning.",
+        "keywords": [
+            "Agent",
+            "Environment",
+            "Machine Learning",
+            "Rewards",
+            "Penalties"
+        ],
+        "difficulty_level": "medium",
+        "page_numbers": [
+            2,
+            4,
+            43,
+            44
+        ],
+        "related_concepts": [
+            "Machine Learning",
+            "Unsupervised Learning",
+            "Supervised Learning"
+        ]
+    },
+    {
+        "name": "K-Means Clustering",
+        "description": "K-Means Clustering is a type of unsupervised learning algorithm that groups similar data points into clusters. It is often used in market basket analysis to identify patterns in customer purchasing behavior.",
+        "keywords": [
+            "Algorithm",
+            "Unsupervised",
+            "K-Means",
+            "Unsupervised Learning",
+            "Clustering",
+            "Features"
+        ],
+        "difficulty_level": "hard",
+        "page_numbers": [
+            2,
+            3,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+        ],
+        "related_concepts": [
+            "Knn K-Nearest Neighbors",
+            "Unsupervised Learning Algorithms",
+            "Machine Learning",
+            "Unsupervised Learning",
+            "Market Basket Analysis",
+            "Association Rule"
+        ]
+    },
+    {
+        "name": "K-Nearest Neighbors",
+        "description": "K-Nearest Neighbors is an unsupervised learning algorithm that finds the most similar data points to a new input based on their features.",
+        "keywords": [
+            "Nearest Neighbors",
+            "Algorithm",
+            "Features"
+        ],
+        "difficulty_level": "hard",
+        "page_numbers": [
+            2,
+            3
+        ],
+        "related_concepts": [
+            "Unsupervised Learning",
+            "Machine Learning"
+        ]
+    },
+    {
+        "name": "Artificial Intelligence",
+        "description": "Artificial intelligence is a broader field that encompasses machine learning and other techniques to enable machines to perform tasks that typically require human intelligence.",
+        "keywords": [
+            "Computer Science",
+            "Human",
+            "Intelligence",
+            "Machine Learning",
+            "Machines"
+        ],
+        "difficulty_level": "easy",
+        "page_numbers": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+        ],
+        "related_concepts": [
+            "Types Of Machine Learning",
+            "Machine Learning",
+            "Unsupervised Learning",
+            "Supervised Learning"
+        ]
+    },
+    {
+        "name": "Types Of Machine Learning",
+        "description": "Types Of Machine Learning is a concept related to Machine Learning, focusing on the different types of machine learning, although the specific types are not detailed in the provided text.",
+        "keywords": [
+            "Machine Learning",
+            "Artificial Intelligence",
+            "Classification"
+        ],
+        "difficulty_level": "medium",
+        "page_numbers": [
+            9,
+            10
+        ],
+        "related_concepts": [
+            "Machine Learning"
+        ]
+    },
+    {
+        "name": "Key Concepts",
+        "description": "Key concepts involve training a model for each shape in a dataset, such as square, rectangle, triangle, and polygon, and labelling them based on their characteristics.",
+        "keywords": [
+            "Dataset",
+            "Shapes",
+            "Labelling"
+        ],
+        "difficulty_level": "medium",
+        "page_numbers": [
+            13,
+            14
+        ],
+        "related_concepts": [
+            "Machine Learning",
+            "Supervised Learning"
+        ]
+    },
+    {
+        "name": "Data Types",
+        "description": "The primary types of data used in machine learning, although not explicitly defined in the text, are implied to be important for training models.",
+        "keywords": [
+            "Data",
+            "Types",
+            "Machine Learning"
+        ],
+        "difficulty_level": "easy",
+        "page_numbers": [
+            11
+        ],
+        "related_concepts": [
+            "Machine Learning",
+            "Key Concepts"
+        ]
+    },
+    {
+        "name": "First Determine Type",
+        "description": "The first step in supervised learning where the type of training dataset is determined. It involves identifying the characteristics of each shape in the dataset to label them correctly.",
+        "keywords": [
+            "training dataset",
+            "shape characteristics",
+            "labeling"
+        ],
+        "difficulty_level": "easy",
+        "page_numbers": [
+            17,
+            18
+        ],
+        "related_concepts": [
+            "Supervised Learning",
+            "Types Of Supervised Learning"
+        ]
+    },
+    {
+        "name": "Types Of Supervised Learning",
+        "description": "A concept that involves executing an algorithm on a training dataset, using validation sets as control parameters, and evaluating the model's accuracy using a test set.",
+        "keywords": [
+            "algorithm execution",
+            "validation sets",
+            "model accuracy"
+        ],
+        "difficulty_level": "medium",
+        "page_numbers": [
+            19,
+            20
+        ],
+        "related_concepts": [
+            "Supervised Learning",
+            "First Determine Type"
+        ]
+    },
+    {
+        "name": "Common Algorithms",
+        "description": "This topic covers Common Algorithms, which involves executing an algorithm on a training dataset and evaluating its accuracy using a test set. It also includes the use of validation sets as control parameters.",
+        "keywords": [
+            "Algorithms",
+            "Training Dataset",
+            "Validation Sets"
+        ],
+        "difficulty_level": "medium",
+        "page_numbers": [
+            21,
+            22
+        ],
+        "related_concepts": [
+            "Steps In Supervised Learning",
+            "Unsupervised Learning"
+        ]
+    },
+    {
+        "name": "Steps In Supervised Learning",
+        "description": "Steps In Supervised Learning involves using models like Naive Bayes and Neural Networks for classification and regression tasks. It is a type of machine learning where models are trained using labeled data.",
+        "keywords": [
+            "Supervised Learning",
+            "Naive Bayes",
+            "Neural Networks"
+        ],
+        "difficulty_level": "medium",
+        "page_numbers": [
+            23,
+            24
+        ],
+        "related_concepts": [
+            "Common Algorithms",
+            "Unsupervised Learning"
+        ]
+    },
+    {
+        "name": "Naive Bayes",
+        "description": "Naive Bayes is a probabilistic classifier based on Bayes' theorem, which assumes independence between features.",
+        "keywords": [
+            "Naive Bayes",
+            "Probabilistic Classifier",
+            "Bayes' Theorem"
+        ],
+        "difficulty_level": "hard",
+        "page_numbers": [
+            23,
+            24
+        ],
+        "related_concepts": [
+            "Steps In Supervised Learning"
+        ]
+    },
+    {
+        "name": "Neural Networks",
+        "description": "Neural Networks are computational models inspired by the human brain, used for both classification and regression tasks, especially effective for complex problems.",
+        "keywords": [
+            "Neural Networks",
+            "Computational Models",
+            "Classification"
+        ],
+        "difficulty_level": "hard",
+        "page_numbers": [
+            23,
+            24
+        ],
+        "related_concepts": [
+            "Steps In Supervised Learning"
+        ]
+    },
+    {
+        "name": "Learning New Things",
+        "description": "Learning new things is defined as unsupervised learning, where models are trained to find hidden patterns in unlabeled data.",
+        "keywords": [
+            "Learning",
+            "Unsupervised",
+            "Patterns"
+        ],
+        "difficulty_level": "medium",
+        "page_numbers": [
+            27,
+            28
+        ],
+        "related_concepts": [
+            "Unsupervised Learning"
+        ]
+    },
+    {
+        "name": "Working Of Unsupervised",
+        "description": "The working of unsupervised learning involves training models using unlabeled data to discover hidden patterns and relationships.",
+        "keywords": [
+            "Unsupervised",
+            "Working",
+            "Patterns"
+        ],
+        "difficulty_level": "medium",
+        "page_numbers": [
+            29,
+            30
+        ],
+        "related_concepts": [
+            "Unsupervised Learning"
+        ]
+    },
+    {
+        "name": "Types Of Unsupervised Learning",
+        "description": "Types of unsupervised learning algorithms include those that find hidden patterns in data without prior labeling. This includes clustering and dimensionality reduction techniques.",
+        "keywords": [
+            "Unsupervised",
+            "Learning",
+            "Algorithms"
+        ],
+        "difficulty_level": "medium",
+        "page_numbers": [
+            31,
+            32
+        ],
+        "related_concepts": [
+            "Unsupervised Learning",
+            "Unsupervised Learning Algorithms"
+        ]
+    },
+    {
+        "name": "Unsupervised Learning Algorithms",
+        "description": "Unsupervised learning algorithms include K-means clustering, KNN, and others that are used for finding associations and patterns in data without labeled outputs.",
+        "keywords": [
+            "Algorithms",
+            "Unsupervised",
+            "K-Means"
+        ],
+        "difficulty_level": "medium",
+        "page_numbers": [
+            33,
+            34,
+            35
+        ],
+        "related_concepts": [
+            "Unsupervised Learning",
+            "Types Of Unsupervised Learning",
+            "K-Means Clustering"
+        ]
+    },
+    {
+        "name": "Association Rule Learning",
+        "description": "Association rule learning is a type of unsupervised learning used to find patterns and relationships between different items in a dataset, such as in market basket analysis.",
+        "keywords": [
+            "Association",
+            "Rule",
+            "Learning"
+        ],
+        "difficulty_level": "medium",
+        "page_numbers": [
+            33,
+            34,
+            35
+        ],
+        "related_concepts": [
+            "Unsupervised Learning",
+            "Unsupervised Learning Algorithms"
+        ]
+    },
+    {
+        "name": "Knn K-Nearest Neighbors",
+        "description": "Knn K-Nearest Neighbors is a type of unsupervised learning algorithm that classifies data points based on their similarity to neighboring points. It is often used in conjunction with K-Means Clustering.",
+        "keywords": [
+            "Knn",
+            "K-Nearest Neighbors",
+            "Unsupervised Learning"
+        ],
+        "difficulty_level": "medium",
+        "page_numbers": [
+            36,
+            39,
+            40
+        ],
+        "related_concepts": [
+            "K Means Clustering",
+            "Association Rule",
+            "Market Basket Analysis"
+        ]
+    },
+    {
+        "name": "Association Rule",
+        "description": "Association Rule is a type of unsupervised learning algorithm that identifies patterns and relationships between different variables. It is often used in market basket analysis to identify products that are frequently purchased together.",
+        "keywords": [
+            "Association Rule",
+            "Market Basket Analysis",
+            "Unsupervised Learning"
+        ],
+        "difficulty_level": "easy",
+        "page_numbers": [
+            36,
+            37,
+            39
+        ],
+        "related_concepts": [
+            "K Means Clustering",
+            "Knn K-Nearest Neighbors",
+            "Market Basket Analysis"
+        ]
+    },
+    {
+        "name": "Market Basket Analysis",
+        "description": "Market Basket Analysis is a technique used to identify patterns and relationships between different products or services. It is often used in retail and marketing to identify opportunities to increase sales and customer loyalty.",
+        "keywords": [
+            "Market Basket Analysis",
+            "Retail",
+            "Marketing"
+        ],
+        "difficulty_level": "easy",
+        "page_numbers": [
+            36,
+            37,
+            39
+        ],
+        "related_concepts": [
+            "K Means Clustering",
+            "Knn K-Nearest Neighbors",
+            "Association Rule"
+        ]
+    },
+    {
+        "name": "Classification",
+        "description": "A type of machine learning task where the algorithm predicts a category or class label for a given input. Examples include spam detection in emails.",
+        "keywords": [
+            "Machine Learning",
+            "Category",
+            "Spam Detection"
+        ],
+        "difficulty_level": "easy",
+        "page_numbers": [
+            41
+        ],
+        "related_concepts": [
+            "Supervised Learning",
+            "Regression"
+        ]
+    },
+    {
+        "name": "Regression",
+        "description": "A type of machine learning task where the algorithm predicts a continuous output value for a given input. Examples include predicting house prices.",
+        "keywords": [
+            "Machine Learning",
+            "Continuous Output",
+            "House Prices"
+        ],
+        "difficulty_level": "easy",
+        "page_numbers": [
+            41
+        ],
+        "related_concepts": [
+            "Supervised Learning",
+            "Classification"
+        ]
+    }
+]

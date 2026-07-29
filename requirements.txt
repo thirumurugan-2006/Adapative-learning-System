@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+python-dotenv
+groq
+sentence-transformers
+faiss-cpu
+langchain
+langchain-text-splitters
+pymupdf
+pdfplumber
+numpy
+pandas
+python-multipart
+pydantic
+requests
+reportlab
+streamlit

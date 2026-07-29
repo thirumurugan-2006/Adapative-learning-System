@@ -1,0 +1,139 @@
+﻿# Environment Variables & Secrets
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.cer
+*.der
+
+# API Keys & Credentials
+secrets.json
+config.json
+credentials.json
+private_key.json
+oauth_token.json
+api_keys.json
+firebase-key.json
+aws_credentials
+.aws/
+.ssh/
+
+# Authentication & Tokens
+.auth
+.token
+*.token
+oauth.json
+access_token.txt
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+database.yml
+config/database.yml
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+*.c9/
+*.iml
+
+# Python
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Logs
+*.log
+logs/
+*.log.*
+session.log
+
+# OS
+.DS_Store
+Thumbs.db
+*.exe
+*.dll
+
+# Node/npm (if used)
+node_modules/
+npm-debug.log
+yarn-error.log
+.npmrc
+
+# Docker
+.dockerignore
+.docker/
+
+# Streamlit Cache
+.streamlit/
+
+# Media Files (large recordings/screenshots - keep local)
+*.webm
+*.mp4
+*.mov
+*.avi
+*.flv
+*.wmv
+
+# Temp Files
+*.tmp
+tmp/
+temp/
+*.bak
+*.backup
+
+# VSCode Settings (optional - comment out if you want to commit)
+# .vscode/settings.json
+# .vscode/extensions.json
+
+# Build Artifacts
+dist/
+build/
+*.whl

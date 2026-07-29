@@ -1,0 +1,178 @@
+[
+    {
+        "id": 1,
+        "concept": "Machine Learning",
+        "type": "short_answer",
+        "question": "Explain the concept and significance of Machine Learning in detail.",
+        "options": null,
+        "correct_answer": "Machine learning is a branch of artificial intelligence and computer science that focuses on using data and algorithms to enable AI to imitate the way humans learn. It is a subarea of artificial intelligence that focuses on the use of data and algorithms to improve accuracy.",
+        "difficulty": "easy",
+        "page_numbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+        ]
+    },
+    {
+        "id": 2,
+        "concept": "Supervised Learning",
+        "type": "short_answer",
+        "question": "Explain the concept and significance of Supervised Learning in detail.",
+        "options": null,
+        "correct_answer": "Supervised learning is a type of machine learning where the AI is trained on labeled data to learn the relationship between the input and output. It involves determining the type of training dataset and using common algorithms to make predictions.",
+        "difficulty": "medium",
+        "page_numbers": [
+            2,
+            3,
+            4,
+            15,
+            16,
+            17,
+            18,
+            26,
+            27,
+            28,
+            29,
+            30,
+            41,
+            42,
+            43,
+            44
+        ]
+    },
+    {
+        "id": 3,
+        "concept": "Unsupervised Learning",
+        "type": "short_answer",
+        "question": "Explain the concept and significance of Unsupervised Learning in detail.",
+        "options": null,
+        "correct_answer": "Unsupervised learning is a type of machine learning where the AI is trained on unlabeled data to discover patterns and relationships. It involves using algorithms such as K-Means Clustering and K-Nearest Neighbors to learn from the data.",
+        "difficulty": "medium",
+        "page_numbers": [
+            2,
+            3,
+            4,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            39
+        ]
+    },
+    {
+        "id": 4,
+        "concept": "Reinforcement Learning",
+        "type": "short_answer",
+        "question": "Explain the concept and significance of Reinforcement Learning in detail.",
+        "options": null,
+        "correct_answer": "Although not clearly defined in the text, Reinforcement Learning is typically a type of machine learning where an agent learns by interacting with an environment and receiving rewards or penalties. However, the text mistakenly describes it using the definition of Supervised Learning.",
+        "difficulty": "medium",
+        "page_numbers": [
+            2,
+            4,
+            43,
+            44
+        ]
+    },
+    {
+        "id": 5,
+        "concept": "K-Means Clustering",
+        "type": "short_answer",
+        "question": "Explain the concept and significance of K-Means Clustering in detail.",
+        "options": null,
+        "correct_answer": "K-Means Clustering is a type of unsupervised learning algorithm that groups similar data points into clusters. It is often used in market basket analysis to identify patterns in customer purchasing behavior.",
+        "difficulty": "hard",
+        "page_numbers": [
+            2,
+            3,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+        ]
+    },
+    {
+        "id": 6,
+        "concept": "Types Of Machine Learning",
+        "type": "short_answer",
+        "question": "Explain the concept and significance of Types Of Machine Learning in detail.",
+        "options": null,
+        "correct_answer": "Types Of Machine Learning is a concept related to Machine Learning, focusing on the different types of machine learning, although the specific types are not detailed in the provided text.",
+        "difficulty": "medium",
+        "page_numbers": [
+            9,
+            10
+        ]
+    },
+    {
+        "id": 7,
+        "concept": "Key Concepts",
+        "type": "short_answer",
+        "question": "Explain the concept and significance of Key Concepts in detail.",
+        "options": null,
+        "correct_answer": "Key concepts involve training a model for each shape in a dataset, such as square, rectangle, triangle, and polygon, and labelling them based on their characteristics.",
+        "difficulty": "medium",
+        "page_numbers": [
+            13,
+            14
+        ]
+    },
+    {
+        "id": 8,
+        "concept": "Types Of Supervised Learning",
+        "type": "short_answer",
+        "question": "Explain the concept and significance of Types Of Supervised Learning in detail.",
+        "options": null,
+        "correct_answer": "A concept that involves executing an algorithm on a training dataset, using validation sets as control parameters, and evaluating the model's accuracy using a test set.",
+        "difficulty": "medium",
+        "page_numbers": [
+            19,
+            20
+        ]
+    },
+    {
+        "id": 9,
+        "concept": "Common Algorithms",
+        "type": "short_answer",
+        "question": "Explain the concept and significance of Common Algorithms in detail.",
+        "options": null,
+        "correct_answer": "This topic covers Common Algorithms, which involves executing an algorithm on a training dataset and evaluating its accuracy using a test set. It also includes the use of validation sets as control parameters.",
+        "difficulty": "medium",
+        "page_numbers": [
+            21,
+            22
+        ]
+    },
+    {
+        "id": 10,
+        "concept": "Steps In Supervised Learning",
+        "type": "short_answer",
+        "question": "Explain the concept and significance of Steps In Supervised Learning in detail.",
+        "options": null,
+        "correct_answer": "Steps In Supervised Learning involves using models like Naive Bayes and Neural Networks for classification and regression tasks. It is a type of machine learning where models are trained using labeled data.",
+        "difficulty": "medium",
+        "page_numbers": [
+            23,
+            24
+        ]
+    }
+]
